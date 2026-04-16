@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CVUCollectTemplate.IA.API/CVUCollectTemplate.IA.API.csproj" />
+  <Project Path="CVUCollectTemplate.IA.Application/CVUCollectTemplate.IA.Application.csproj" />
+  <Project Path="CVUCollectTemplate.IA.Domain/CVUCollectTemplate.IA.Domain.csproj" />
+  <Project Path="CVUCollectTemplate.IA.Infrastructure/CVUCollectTemplate.IA.Infrastructure.csproj" />
+  <Project Path="CVUCollectTemplate.IA.Tests/CVUCollectTemplate.IA.Tests.csproj" />
+</Solution>

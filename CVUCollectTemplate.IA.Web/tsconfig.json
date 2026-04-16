@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noImplicitAny": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "experimentalDecorators": true,
+    "useUnknownInCatchVariables": false,
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "@models/*": ["src/models/*"],
+      "@viewmodels/*": ["src/viewmodels/*"],
+      "@views/*": ["src/views/*"],
+      "@coordinators/*": ["src/coordinators/*"],
+      "@services/*": ["src/models/services/*"],
+      "@utils/*": ["src/utils/*"],
+      "@hooks/*": ["src/hooks/*"],
+      "@config/*": ["src/config/*"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}

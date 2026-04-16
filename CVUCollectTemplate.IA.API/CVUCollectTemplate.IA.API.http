@@ -1,0 +1,6 @@
+@CVUCollectPrueba.v2.IA.API_HostAddress = http://localhost:5178
+
+GET {{CVUCollectPrueba.v2.IA.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

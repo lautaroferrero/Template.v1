@@ -1,0 +1,45 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.nupkg
+*.snupkg
+project.lock.json
+.dotnet/
+
+# EF Core migrations (keep .gitkeep, ignore generated migrations)
+# Remove this if you want to track migrations
+# */Migrations/*.cs
+
+# Logs
+logs/
+*.log
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.local
+.env.*.local
+
+# Coverage
+coverage/
+TestResults/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+
+# Claude local settings
+.claude/settings.local.json
+
+# TypeScript build info
+*.tsbuildinfo
